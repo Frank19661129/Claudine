@@ -1,0 +1,17 @@
+# Claudine Project Documentation - .gitignore
+# Exclude module directories (they have their own git repos)
+
+Claudine-Voice/
+Claudine-Scan/
+Claudine-Documentflow/
+Claudine-NFC-blocker/
+Claudine-pERP/
+Claudine-Voice-Notes-Feature-Backup/
+Release 1.0/
+builds/
+
+# Exclude build artifacts and temporary files
+*.apk
+*.log
+.DS_Store
+*.tmp
